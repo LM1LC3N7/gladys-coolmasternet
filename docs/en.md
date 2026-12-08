@@ -119,3 +119,5 @@ number) gets its own devices.
 Protocol logic ported from
 [pycoolmasternet-async](https://github.com/OnFreund/pycoolmasternet-async)
 (MIT, On Freund, Steven Grimm). See `THIRD_PARTY_NOTICES.md`.
+
+CoolAutomation and its logo are trademarks of CoolAutomation. This integration is unofficial and is not affiliated with, endorsed or sponsored by CoolAutomation.

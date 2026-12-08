@@ -127,3 +127,5 @@ propres appareils.
 Logique de protocole portée de
 [pycoolmasternet-async](https://github.com/OnFreund/pycoolmasternet-async)
 (MIT, On Freund, Steven Grimm). Voir `THIRD_PARTY_NOTICES.md`.
+
+CoolAutomation et son logo sont des marques de CoolAutomation. Cette intégration est non officielle, sans lien avec CoolAutomation ni approuvée par CoolAutomation.

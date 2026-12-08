@@ -36,3 +36,5 @@ rules.
 ## License
 
 Apache License 2.0, see [LICENSE](LICENSE).
+
+CoolAutomation and its logo are trademarks of CoolAutomation. This integration is unofficial and is not affiliated with, endorsed or sponsored by CoolAutomation.

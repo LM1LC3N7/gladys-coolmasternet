@@ -59,3 +59,5 @@ and read once; a status field that is not one of the known forms is unknown
 default, decided on a fresh read, confirmed only by a read back, never
 retried; the setpoint is bounded to 16-30 °C and converted for bridges in °F;
 `filt` (filter reset) and `feed` (ambient temperature hint) are not used.
+
+CoolAutomation and its logo are trademarks of CoolAutomation. This integration is unofficial and is not affiliated with, endorsed or sponsored by CoolAutomation.

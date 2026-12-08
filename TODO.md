@@ -79,6 +79,7 @@
   rest of the interval.
 - Not used: `filt` (filter reset), `feed` (ambient temperature), the demand
   flag.
+- 2026-12-08 — Logo: permitted; ToS (coolautomation.com/terms-of-service/) only has a general platform-content clause, none about logos; logo = header SVG of https://coolautomation.com/ ; holder read in the footer (© 2026 CoolAutomation).
 
 ## Next
 
